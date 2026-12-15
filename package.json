@@ -1,0 +1,16 @@
+{
+  "name": "aetherfuel-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AetherFuel — Futuristic Gym Diet & Nutrition Management System",
+  "scripts": {
+    "dev": "concurrently -n \"SERVER,CLIENT\" -c \"cyan,lime\" \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix server run build && npm --prefix client run build",
+    "seed": "npm --prefix server run seed",
+    "typecheck": "npm --prefix server run typecheck && npm --prefix client run typecheck",
+    "test": "npm --prefix server run test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
